@@ -54,7 +54,7 @@ Estruturação de um prompt claro e objetivo para orientar uma inteligência art
 * **Objetivo:** Registrar pedidos de formulário e notificar a gestão automaticamente.
 * **Ferramentas:** Google Forms, Google Sheets e Gmail.
 
-[Ver prompt completo](./desafio-criativo-n8n/prompt.md)
+[Ver prompt completo](./desafio-criativo-n8n-prompt.md)
 
 ## Organização
 
